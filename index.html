@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Saddam Hussain - Full Stack Developer Portfolio | React, Node.js, Java, Python" />
+    <meta name="keywords" content="Saddam Hussain, Full Stack Developer, React, Node.js, Java, Python, Portfolio" />
+    <meta name="author" content="Saddam Hussain" />
+    <meta property="og:title" content="Saddam Hussain | Full Stack Developer" />
+    <meta property="og:description" content="Building scalable web solutions with modern technologies" />
+    <title>Saddam Hussain | Full Stack Developer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- ===== MOBILE MENU ===== -->
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="mobile-close" onclick="closeMobileMenu()"><i class="fas fa-times"></i></button>
+        <a href="#about" onclick="closeMobileMenu()">About</a>
+        <a href="#education" onclick="closeMobileMenu()">Education</a>
+        <a href="#experience" onclick="closeMobileMenu()">Experience</a>
+        <a href="#skills" onclick="closeMobileMenu()">Skills</a>
+        <a href="#projects" onclick="closeMobileMenu()">Projects</a>
+        <a href="#achievements" onclick="closeMobileMenu()">Achievements</a>
+        <a href="#certifications" onclick="closeMobileMenu()">Certs</a>
+        <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+    </div>
+
+    <!-- ===== NAV ===== -->
+    <nav id="navbar">
+        <a href="#hero" class="nav-logo">SH.</a>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#achievements">Awards</a></li>
+            <li><a href="#certifications">Certs</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+            <button class="theme-btn" onclick="toggleTheme()" id="themeBtn"><i class="fas fa-moon"></i></button>
+            <button class="menu-btn" onclick="openMobileMenu()"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section id="hero">
+        <canvas id="hero-canvas"></canvas>
+        <div class="hero-inner">
+            <div class="hero-left">
+                <div class="hero-badge"><i class="fas fa-circle"></i> Available for Opportunities</div>
+                <h1 class="hero-name glitch" data-text="Saddam Hussain">
+                    Er. Saddam<br /><span>Hussain</span>
+                </h1>
+                <div class="hero-title">// Full Stack Developer &amp; Tech Enthusiast</div>
+                <p class="hero-desc">
+                    Crafting scalable, high-performance web applications with modern technologies.
+                    Passionate about clean code, intuitive UX, and building solutions that make a real impact.
+                </p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn-primary"><i class="fas fa-rocket"></i> View Projects</a>
+                    <a href="https://drive.google.com/file/d/1ell0tTHB5ntMOhqUIRut6MnrD82ZDDVv/view?usp=drivesdk" target="_blank" class="btn-outline"><i class="fas fa-download"></i> Resume</a>
+                    <a href="#contact" class="btn-outline"><i class="fas fa-paper-plane"></i> Contact</a>
+                </div>
+                <div class="hero-social">
+                    <a href="mailto:saddamhussain.it0@gmail.com" class="social-link" title="Email"><i class="fas fa-envelope"></i></a>
+                    <a href="https://linkedin.com" target="_blank" class="social-link" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com" target="_blank" class="social-link" title="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://leetcode.com" target="_blank" class="social-link" title="LeetCode"><i class="fas fa-code"></i></a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-photo-wrap">
+                    <div class="hero-photo-ring"></div>
+                    <div class="hero-photo-ring2"></div>
+                    <img class="hero-photo" src="assets/images/hero-photo.jpg" alt="Hero Photo">
+                    <div class="hero-card-float">
+                        <div class="float-icon blue"><i class="fas fa-code"></i></div>
+                        <div><div class="float-label">Problems Solved</div><div class="float-val">250+</div></div>
+                    </div>
+                    <div class="hero-card-float">
+                        <div class="float-icon purple"><i class="fas fa-certificate"></i></div>
+                        <div><div class="float-label">Certifications</div><div class="float-val">7+</div></div>
+                    </div>
+                    <div class="hero-card-float">
+                        <div class="float-icon gold"><i class="fas fa-star"></i></div>
+                        <div><div class="float-label">CGPA</div><div class="float-val">7.84</div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about">
+        <div class="container">
+            <div class="reveal">
+                <div class="section-eyebrow">01 — Who I Am</div>
+                <h2 class="section-title">About <span>Me</span></h2>
+                <div class="divider"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text reveal-left">
+                    <p>Hi! I'm <strong>Saddam Hussain</strong>, a final-year B.Tech Information Technology student from Excel Engineering College, passionate about building full-stack web applications that solve real problems.</p>
+                    <p>With hands-on experience in <strong>Java, Python, JavaScript, React.js, Node.js</strong>, and multiple databases, I combine technical depth with strong problem-solving instincts. I've solved 250+ coding problems across LeetCode, HackerRank, and GeeksforGeeks.</p>
+                    <p>My goal is to secure an entry-level Full Stack Developer role where I can bring my skills to a fast-moving team and grow into a senior engineer. I thrive at the intersection of clean architecture and great user experience.</p>
+                    <div class="coding-wrap">
+                        <div class="coding-stat"><i class="fas fa-laptop-code"></i><div><div class="cs-label">LeetCode</div><div class="cs-val">150+ Problems</div></div></div>
+                        <div class="coding-stat"><i class="fab fa-github"></i><div><div class="cs-label">HackerRank+GFG</div><div class="cs-val">100+ Problems</div></div></div>
+                        <div class="coding-stat"><i class="fas fa-project-diagram"></i><div><div class="cs-label">Projects</div><div class="cs-val">3 Live/WIP</div></div></div>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-card reveal"><div class="stat-num">7.84</div><div class="stat-label">CGPA — B.Tech IT</div></div>
+                        <div class="stat-card reveal"><div class="stat-num">7+</div><div class="stat-label">Certifications Earned</div></div>
+                        <div class="stat-card reveal"><div class="stat-num">5+</div><div class="stat-label">Languages Known</div></div>
+                        <div class="stat-card reveal"><div class="stat-num">1</div><div class="stat-label">Industry Internship</div></div>
+                    </div>
+                </div>
+                <div class="reveal-right">
+                    <p style="font-size:.8rem;font-family:var(--font-mono);color:var(--accent);margin-bottom:1rem;">// Core Strengths</p>
+                    <div class="strengths-grid">
+                        <div class="strength-tag"><i class="fas fa-brain"></i>Problem Solving</div>
+                        <div class="strength-tag"><i class="fas fa-users"></i>Teamwork</div>
+                        <div class="strength-tag"><i class="fas fa-lightbulb"></i>Critical Thinking</div>
+                        <div class="strength-tag"><i class="fas fa-crown"></i>Leadership</div>
+                        <div class="strength-tag"><i class="fas fa-comments"></i>Communication</div>
+                        <div class="strength-tag"><i class="fas fa-code-branch"></i>Full Stack Dev</div>
+                        <div class="strength-tag"><i class="fas fa-shield-alt"></i>Cybersecurity</div>
+                        <div class="strength-tag"><i class="fas fa-database"></i>Database Design</div>
+                    </div>
+                    <div style="margin-top:2rem;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius2);padding:1.75rem;">
+                        <div style="font-size:.8rem;font-family:var(--font-mono);color:var(--accent);margin-bottom:1rem;">// Personal</div>
+                        <div style="display:flex;flex-direction:column;gap:.75rem;">
+                            <div style="display:flex;gap:.75rem;align-items:center;font-size:.88rem;color:var(--text2)"><i class="fas fa-map-marker-alt" style="color:var(--accent);width:18px;"></i>Bihar, India</div>
+                            <div style="display:flex;gap:.75rem;align-items:center;font-size:.88rem;color:var(--text2)"><i class="fas fa-birthday-cake" style="color:var(--accent2);width:18px;"></i>16 Feb 2002</div>
+                            <div style="display:flex;gap:.75rem;align-items:center;font-size:.88rem;color:var(--text2)"><i class="fas fa-language" style="color:var(--accent3);width:18px;"></i>English, Hindi</div>
+                            <div style="display:flex;gap:.75rem;align-items:center;font-size:.88rem;color:var(--text2)"><i class="fas fa-cricket" style="color:var(--gold);width:18px;"></i>Cricket, Travelling, Movies</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EDUCATION ===== -->
+    <section id="education" style="background:var(--bg2);">
+        <div class="container">
+            <div class="reveal">
+                <div class="section-eyebrow">02 — Academic Background</div>
+                <h2 class="section-title">My <span>Education</span></h2>
+                <div class="divider"></div>
+                <p class="section-sub">Building a strong technical foundation through dedicated academic pursuit.</p>
+            </div>
+            <div class="edu-grid">
+                <div class="edu-card reveal tilt-card">
+                    <div class="edu-degree">B.Tech — Information Technology</div>
+                    <div class="edu-school">Excel Engineering College</div>
+                    <div class="edu-meta"><span>2022 – May 2026</span><span>Tamil Nadu</span></div>
+                    <div class="edu-cgpa"><i class="fas fa-star"></i>CGPA: 7.84</div>
+                    <p style="font-size:.82rem;color:var(--text2);margin-top:1rem;line-height:1.6;">Specialization in Full Stack Development, DSA, OOPs, Database Management, and Cybersecurity concepts.</p>
+                </div>
+                <div class="edu-card reveal tilt-card">
+                    <div class="edu-degree">Intermediate (12th)</div>
+                    <div class="edu-school">BSEB Board Patna</div>
+                    <div class="edu-meta"><span>2020</span><span>Bihar</span></div>
+                    <div class="edu-cgpa"><i class="fas fa-percent"></i>Score: 68.2%</div>
+                    <p style="font-size:.82rem;color:var(--text2);margin-top:1rem;line-height:1.6;">Completed higher secondary with focus on Science and Mathematics.</p>
+                </div>
+                <div class="edu-card reveal tilt-card">
+                    <div class="edu-degree">Matric (10th)</div>
+                    <div class="edu-school">BSEB Board Patna</div>
+                    <div class="edu-meta"><span>2018</span><span>Bihar</span></div>
+                    <div class="edu-cgpa"><i class="fas fa-percent"></i>Score: 64%</div>
+                    <p style="font-size:.82rem;color:var(--text2);margin-top:1rem;line-height:1.6;">Completed secondary education with a strong foundation in core subjects.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EXPERIENCE ===== -->
+    <section id="experience">
+        <div class="container">
+            <div class="reveal">
+                <div class="section-eyebrow">03 — Work History</div>
+                <h2 class="section-title">My <span>Experience</span></h2>
+                <div class="divider"></div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card reveal tilt-card">
+                        <div class="tl-role">Web Development Intern</div>
+                        <div class="tl-company">TechAmrex Pvt. Ltd.</div>
+                        <div class="tl-meta">
+                            <span class="tl-tag"><i class="fas fa-calendar"></i>Dec 2024 – Jan 2025</span>
+                            <span class="tl-tag"><i class="fas fa-map-pin"></i>Remote</span>
+                            <span class="tl-tag" style="background:rgba(72,187,120,0.1);color:var(--green);border-color:rgba(72,187,120,.3)"><i class="fas fa-certificate"></i>Certified</span>
+                        </div>
+                        <ul class="tl-list">
+                            <li>Developed and deployed production-ready web pages using HTML5, CSS3, and JavaScript with focus on responsive design</li>
+                            <li>Collaborated with the design team to implement UI/UX improvements across client-facing products</li>
+                            <li>Demonstrated outstanding achievement recognized by company co-founder Himanshu Kumar</li>
+                            <li>Applied modern web standards and best practices in a real-world industry setting</li>
+                            <li>Certificate No: 101143786 — Outstanding dedication and commitment awarded</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card reveal tilt-card">
+                        <div class="tl-role">Self-Directed Learning &amp; Projects</div>
+                        <div class="tl-company">Independent Developer</div>
+                        <div class="tl-meta">
+                            <span class="tl-tag"><i class="fas fa-calendar"></i>2022 – Present</span>
+                            <span class="tl-tag"><i class="fas fa-map-pin"></i>Personal</span>
+                        </div>
+                        <ul class="tl-list">
+                            <li>Built 3+ full-stack projects independently, including an e-commerce platform and personal portfolio</li>
+                            <li>Solved 150+ LeetCode problems and 100+ HackerRank/GFG problems, strengthening DSA fundamentals</li>
+                            <li>Earned 7+ certifications from Microsoft, IBM, Google Cloud, Apna College, and Simplilearn</li>
+                            <li>Won Google Cloud Skills Arcade swag kit through successful completion of cloud learning challenges</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills" style="background:var(--bg2);">
+        <div class="container">
+            <div class="reveal">
+                <div class="section-eyebrow">04 — Technical Arsenal</div>
+                <h2 class="section-title">My <span>Skills</span></h2>
+                <div class="divider"></div>
+            </div>
+            <div class="skills-layout">
+                <div class="skill-block reveal">
+                    <div class="skill-block-title"><i class="fas fa-code"></i>Programming Languages</div>
+                    <div class="skill-bar-wrap"><div class="skill-bar-top"><span class="skill-bar-name">Java</span><span class="skill-bar-pct">85%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div></div>
+                    <div class="skill-bar-wrap"><div class="skill-bar-top"><span class="skill-bar-name">JavaScript</span><span class="skill-bar-pct">80%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div></div>
+                    <div class="skill-bar-wrap"><div class="skill-bar-top"><span class="skill-bar-name">Python</span><span class="skill-bar-pct">75%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="75"></div></div></div>
+                    <div class="skill-bar-wrap"><div class="skill-bar-top"><span class="skill-bar-name">PHP</span><span class="skill-bar-pct">65%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="65"></div></div></div>
+                    <div class="skill-bar-wrap"><div class="skill-bar-top"><span class="skill-bar-name">Golang</span><span class="skill-bar-pct">50%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="50"></div></div></div>
+                </div>
+                <div class="skill-block reveal">
+                    <div class="skill-block-title"><i class="fas fa-layer-group"></i>Web Technologies</div>
+                    <div class="skill-bar-wrap"><div class="skill-bar-top"><span class="skill-bar-name">React.js</span><span class="skill-bar-pct">78%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="78"></div></div></div>
+                    <div class="skill-bar-wrap"><div class="skill-bar-top"><span class="skill-bar-name">Node.js</span><span class="skill-bar-pct">72%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="72"></div></div></div>
+                    <div class="skill-bar-wrap"><div class="skill-bar-top"><span class="skill-bar-name">HTML5 / CSS3</span><span class="skill-bar-pct">90%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div></div>
+                    <div class="skill-bar-wrap"><div class="skill-bar-top"><span class="skill-bar-name">Laravel</span><span class="skill-bar-pct">60%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="60"></div></div></div>
+                    <div class="skill-bar-wrap"><div class="skill-bar-top"><span class="skill-bar-name">Bootstrap</span><span class="skill-bar-pct">85%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div></div>
+                </div>
+                <div class="skill-block reveal">
+                    <div class="skill-block-title"><i class="fas fa-database"></i>Databases</div>
+                    <div class="skill-bar-wrap"><div class="skill-bar-top"><span class="skill-bar-name">MySQL</span><span class="skill-bar-pct">80%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div></div>
+                    <div class="skill-bar-wrap"><div class="skill-bar-top"><span class="skill-bar-name">MongoDB</span><span class="skill-bar-pct">70%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="70"></div></div></div>
+                    <div class="skill-bar-wrap"><div class="skill-bar-top"><span class="skill-bar-name">DBMS Concepts</span><span class="skill-bar-pct">75%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="75"></div></div></div>
+                </div>
+                <div class="skill-block reveal">
+                    <div class="skill-block-title"><i class="fas fa-tools"></i>Tools &amp; Concepts</div>
+                    <div class="skill-tags">
+                        <span class="skill-chip">VS Code</span>
+                        <span class="skill-chip">GitHub</span>
+                        <span class="skill-chip">DSA</span>
+                        <span class="skill-chip">OOPs</span>
+                        <span class="skill-chip">Cybersecurity</span>
+                        <span class="skill-chip">Tally Prime</span>
+                        <span class="skill-chip">MS Office</span>
+                        <span class="skill-chip">REST APIs</span>
+                        <span class="skill-chip">Vercel</span>
+                        <span class="skill-chip">Express.js</span>
+                        <span class="skill-chip">Google Cloud</span>
+                        <span class="skill-chip">Azure AI</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects">
+        <div class="container">
+            <div class="reveal">
+                <div class="section-eyebrow">05 — What I've Built</div>
+                <h2 class="section-title">Featured <span>Projects</span></h2>
+                <div class="divider"></div>
+            </div>
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+                <button class="filter-btn" data-filter="frontend">Frontend</button>
+                <button class="filter-btn" data-filter="backend">Backend</button>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card reveal tilt-card" data-category="fullstack">
+                    <div class="project-header">
+                        <div class="project-icon">🛒</div>
+                        <span class="project-status status-live">Live</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-title">Online Shopping Mall Management</div>
+                        <div class="project-desc">A dynamic web-based e-commerce platform enabling customers, sellers, and administrators to seamlessly browse, purchase, and manage products. Features separate dashboards for each user role with complete order management.</div>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML/CSS</span><span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Bootstrap</span><span class="tech-tag">PHP</span>
+                            <span class="tech-tag">MySQL</span><span class="tech-tag">Node.js</span>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://ecommercenitish.vercel.app/" target="_blank" class="proj-link"><i class="fas fa-external-link-alt"></i>Live Demo</a>
+                        <a href="#" class="proj-link"><i class="fab fa-github"></i>GitHub</a>
+                    </div>
+                </div>
+                <div class="project-card reveal tilt-card" data-category="frontend">
+                    <div class="project-header">
+                        <div class="project-icon">💼</div>
+                        <span class="project-status status-live">Live</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-title">Personal Portfolio Website</div>
+                        <div class="project-desc">A fully responsive personal portfolio showcasing projects, skills, and achievements. Built with pure HTML, CSS, and JavaScript with smooth animations and mobile-first design.</div>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript ES6</span><span class="tech-tag">Bootstrap</span>
+                            <span class="tech-tag">Node.js</span><span class="tech-tag">Express.js</span>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://protfoliosaddamhussain.vercel.app/" target="_blank" class="proj-link"><i class="fas fa-external-link-alt"></i>Live Demo</a>
+                        <a href="#" class="proj-link"><i class="fab fa-github"></i>GitHub</a>
+                    </div>
+                </div>
+                <div class="project-card reveal tilt-card" data-category="fullstack backend">
+                    <div class="project-header">
+                        <div class="project-icon">🎓</div>
+                        <span class="project-status status-wip">In Progress</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-title">E-Learning Portal</div>
+                        <div class="project-desc">A comprehensive Learning Management System with student and teacher dashboards, online course modules, assessments, and progress tracking. Currently building in Java with MySQL backend.</div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Java</span><span class="tech-tag">HTML5/CSS3</span>
+                            <span class="tech-tag">JavaScript</span><span class="tech-tag">Laravel</span>
+                            <span class="tech-tag">MySQL</span><span class="tech-tag">MongoDB</span>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <a href="#" class="proj-link"><i class="fas fa-external-link-alt"></i>Coming Soon</a>
+                        <a href="#" class="proj-link"><i class="fab fa-github"></i>GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ACHIEVEMENTS ===== -->
+    <section id="achievements" style="background:var(--bg2);">
+        <div class="container">
+            <div class="reveal">
+                <div class="section-eyebrow">06 — Recognition</div>
+                <h2 class="section-title">Achievements &amp; <span>Awards</span></h2>
+                <div class="divider"></div>
+            </div>
+            <div class="ach-grid">
+                <div class="ach-card reveal">
+                    <div class="ach-icon gold"><i class="fab fa-google"></i></div>
+                    <div class="ach-title">Google Cloud Skills Arcade</div>
+                    <div class="ach-desc">Won the Google Cloud Skills Arcade challenge and received the official Google Cloud swag kit including laptop bag, t-shirt, adapter, and more.</div>
+                </div>
+                <div class="ach-card reveal">
+                    <div class="ach-icon blue"><i class="fas fa-code"></i></div>
+                    <div class="ach-title">150+ LeetCode Problems</div>
+                    <div class="ach-desc">Consistently solved algorithmic challenges on LeetCode, demonstrating strong DSA fundamentals in Java and problem-solving efficiency.</div>
+                </div>
+                <div class="ach-card reveal">
+                    <div class="ach-icon purple"><i class="fas fa-medal"></i></div>
+                    <div class="ach-title">TechAmrex Internship Award</div>
+                    <div class="ach-desc">Recognized for outstanding achievement, dedication, and commitment during Web Development Internship at TechAmrex Pvt. Ltd. by Co-Founder Himanshu Kumar.</div>
+                </div>
+                <div class="ach-card reveal">
+                    <div class="ach-icon green"><i class="fas fa-graduation-cap"></i></div>
+                    <div class="ach-title">CGPA 7.84 — B.Tech IT</div>
+                    <div class="ach-desc">Maintained a strong academic record with 7.84 CGPA throughout the B.Tech Information Technology program at Excel Engineering College.</div>
+                </div>
+                <div class="ach-card reveal">
+                    <div class="ach-icon cyan"><i class="fas fa-certificate"></i></div>
+                    <div class="ach-title">Microsoft Azure Certified</div>
+                    <div class="ach-desc">Completed Microsoft Azure AI Fundamentals module on Visual Tools for Machine Learning, certified by Satya Narayana Nadella, Microsoft CEO.</div>
+                </div>
+                <div class="ach-card reveal">
+                    <div class="ach-icon blue"><i class="fab fa-hackerrank"></i></div>
+                    <div class="ach-title">100+ HackerRank / GFG</div>
+                    <div class="ach-desc">Solved 100+ problems across HackerRank and GeeksforGeeks covering arrays, strings, trees, graphs, and dynamic programming.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CERTIFICATIONS ===== -->
+    <section id="certifications">
+        <div class="container">
+            <div class="reveal">
+                <div class="section-eyebrow">07 — Credentials</div>
+                <h2 class="section-title">My <span>Certifications</span></h2>
+                <div class="divider"></div>
+            </div>
+            <div class="cert-grid">
+                <div class="cert-card reveal">
+                    <div class="cert-logo" style="color:#0078d4;background:rgba(0,120,212,0.1);">🪟</div>
+                    <div class="cert-body">
+                        <div class="cert-name">Azure AI Fundamentals: Visual Tools for ML</div>
+                        <div class="cert-org">Microsoft</div>
+                        <div class="cert-date">May 5, 2023</div>
+                        <a href="https://drive.google.com/file/d/16zquZitkjeCqE-cXCrvJcsqadw3ZfMSi/view?usp=drivesdk" target="_blank" class="cert-link"><i class="fas fa-external-link-alt"></i>View Credential</a>
+                    </div>
+                </div>
+                <div class="cert-card reveal">
+                    <div class="cert-logo" style="color:#e63946;background:rgba(230,57,70,0.1);">🔵</div>
+                    <div class="cert-body">
+                        <div class="cert-name">Getting Started with Threat Intelligence &amp; Hunting</div>
+                        <div class="cert-org">IBM SkillsBuild</div>
+                        <div class="cert-date">Nov 8, 2023</div>
+                        <a href="https://www.credly.com/go/PVIqzzay" target="_blank" class="cert-link"><i class="fas fa-external-link-alt"></i>Verify on Credly</a>
+                    </div>
+                </div>
+                <div class="cert-card reveal">
+                    <div class="cert-logo" style="color:#ff6b35;background:rgba(255,107,53,0.1);">☕</div>
+                    <div class="cert-body">
+                        <div class="cert-name">Alpha — DSA with Java</div>
+                        <div class="cert-org">Apna College</div>
+                        <div class="cert-date">2024</div>
+                        <a href="https://drive.google.com/file/d/1kkQafaQCYlwU5Rp_AMnTZiphq_Sk6Ur8/view?usp=drivesdk" target="_blank" class="cert-link"><i class="fas fa-external-link-alt"></i>View Credential</a>
+                    </div>
+                </div>
+                <div class="cert-card reveal">
+                    <div class="cert-logo" style="color:#00b4d8;background:rgba(0,180,216,0.1);">🐍</div>
+                    <div class="cert-body">
+                        <div class="cert-name">IBM Professional Development Certification</div>
+                        <div class="cert-org">IBM</div>
+                        <div class="cert-date">Nov 21, 2023</div>
+                        <a href="https://drive.google.com/file/d/1Nsz1LAZT_XFwB0xRMZAS1sOnPQgm1h1f/view?usp=drivesdk" target="_blank" class="cert-link"><i class="fas fa-external-link-alt"></i>View Credential</a>
+                    </div>
+                </div>
+                <div class="cert-card reveal">
+                    <div class="cert-logo" style="color:#2ecc71;background:rgba(46,204,113,0.1);">🌐</div>
+                    <div class="cert-body">
+                        <div class="cert-name">Building Responsive Landing Page (HTML &amp; CSS)</div>
+                        <div class="cert-org">Geekster</div>
+                        <div class="cert-date">Jun 26, 2024</div>
+                        <a href="https://drive.google.com/file/d/1ISSZtxS_f-33r9QcA9nvWyBtBThk2F6K/view?usp=drivesdk" target="_blank" class="cert-link"><i class="fas fa-external-link-alt"></i>View Credential</a>
+                    </div>
+                </div>
+                <div class="cert-card reveal">
+                    <div class="cert-logo" style="color:#4285f4;background:rgba(66,133,244,0.1);">☁️</div>
+                    <div class="cert-body">
+                        <div class="cert-name">SimpliLearn Training &amp; Achievements</div>
+                        <div class="cert-org">SimpliLearn</div>
+                        <div class="cert-date">Oct 19, 2024</div>
+                        <a href="https://drive.google.com/file/d/1Aq7lHBYT-VxGjPWtP7n8tzpFIczTj_mW/view?usp=drivesdk" target="_blank" class="cert-link"><i class="fas fa-external-link-alt"></i>View Credential</a>
+                    </div>
+                </div>
+                <div class="cert-card reveal">
+                    <div class="cert-logo" style="color:#8b5cf6;background:rgba(139,92,246,0.1);">💻</div>
+                    <div class="cert-body">
+                        <div class="cert-name">Web Development Internship</div>
+                        <div class="cert-org">TechAmrex Pvt. Ltd.</div>
+                        <div class="cert-date">Jan 2025</div>
+                        <a href="https://drive.google.com/file/d/1_6JT3TYBEx0YAu7AxYEb-t2HifA_jxC9/view?usp=drivesdk" target="_blank" class="cert-link"><i class="fas fa-external-link-alt"></i>View Certificate</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section id="testimonials" style="background:var(--bg2);">
+        <div class="container">
+            <div class="reveal">
+                <div class="section-eyebrow">08 — What People Say</div>
+                <h2 class="section-title">Testi<span>monials</span></h2>
+                <div class="divider"></div>
+            </div>
+            <div class="testimonials-wrap">
+                <div class="testi-card reveal">
+                    <div class="testi-avatar">H</div>
+                    <div class="testi-text">"Saddam demonstrated outstanding dedication, commitment, and exceptional skills during his Web Development Internship. His ability to grasp new technologies quickly and deliver quality work was impressive."</div>
+                    <div class="testi-name">Himanshu Kumar</div>
+                    <div class="testi-role">Co-Founder, TechAmrex Pvt. Ltd.</div>
+                </div>
+                <div class="testi-card reveal" style="opacity:.55;">
+                    <div class="testi-avatar" style="background:var(--surface2);color:var(--text3);">?</div>
+                    <div class="testi-placeholder">💬 Your recommendation will appear here. Connect on LinkedIn to leave a testimonial.</div>
+                </div>
+                <div class="testi-card reveal" style="opacity:.55;">
+                    <div class="testi-avatar" style="background:var(--surface2);color:var(--text3);">?</div>
+                    <div class="testi-placeholder">💬 Your recommendation will appear here. Connect on LinkedIn to leave a testimonial.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact">
+        <div class="container">
+            <div class="reveal">
+                <div class="section-eyebrow">09 — Get In Touch</div>
+                <h2 class="section-title">Let's <span>Connect</span></h2>
+                <div class="divider"></div>
+                <p class="section-sub">Open to full-time opportunities, freelance projects, and collaborations. Let's build something great together.</p>
+            </div>
+            <div class="contact-layout">
+                <div class="contact-info reveal-left">
+                    <a href="mailto:saddamhussain.it0@gmail.com" class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div><div class="contact-text-label">Email</div><div class="contact-text-val">saddamhussain.it0@gmail.com</div></div>
+                    </a>
+                    <a href="tel:+916202615973" class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                        <div><div class="contact-text-label">Phone</div><div class="contact-text-val">+91 6202615973</div></div>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" class="contact-item">
+                        <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+                        <div><div class="contact-text-label">LinkedIn</div><div class="contact-text-val">linkedin.com/in/saddamhussain</div></div>
+                    </a>
+                    <a href="https://github.com" target="_blank" class="contact-item">
+                        <div class="contact-icon"><i class="fab fa-github"></i></div>
+                        <div><div class="contact-text-label">GitHub</div><div class="contact-text-val">github.com/saddamhussain</div></div>
+                    </a>
+                    <a href="https://leetcode.com" target="_blank" class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-code"></i></div>
+                        <div><div class="contact-text-label">LeetCode</div><div class="contact-text-val">leetcode.com/saddamhussain</div></div>
+                    </a>
+                    <div class="contact-item" style="cursor:default;">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div><div class="contact-text-label">Location</div><div class="contact-text-val">Bihar, India 🇮🇳</div></div>
+                    </div>
+                </div>
+                <div class="reveal-right">
+                    <div class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group"><label>First Name</label><input type="text" placeholder="Saddam" /></div>
+                            <div class="form-group"><label>Last Name</label><input type="text" placeholder="Hussain" /></div>
+                        </div>
+                        <div class="form-group"><label>Email Address</label><input type="email" placeholder="your@email.com" /></div>
+                        <div class="form-group"><label>Subject</label><input type="text" placeholder="I have an opportunity for you!" /></div>
+                        <div class="form-group"><label>Message</label><textarea rows="5" placeholder="Tell me about the role, project, or collaboration..."></textarea></div>
+                        <button class="form-submit" onclick="handleContactSubmit(event)"><i class="fas fa-paper-plane"></i>Send Message</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="nav-logo">SH.</div>
+                    <p>Full Stack Developer crafting scalable, performant web applications. Always learning, always building.</p>
+                    <div class="footer-social">
+                        <a href="mailto:saddamhussain.it0@gmail.com" class="social-link"><i class="fas fa-envelope"></i></a>
+                        <a href="https://linkedin.com" target="_blank" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com" target="_blank" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="https://leetcode.com" target="_blank" class="social-link"><i class="fas fa-code"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about">About Me</a></li>
+                        <li><a href="#education">Education</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>More</h4>
+                    <ul class="footer-links">
+                        <li><a href="#achievements">Achievements</a></li>
+                        <li><a href="#certifications">Certifications</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-copy">© 2025 <span>Saddam Hussain</span>. All rights reserved.</div>
+                <div class="footer-made">Built with <span style="color:var(--red);">❤</span> &amp; lots of ☕</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== BACK TO TOP ===== -->
+    <button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
